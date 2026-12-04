@@ -120,4 +120,9 @@ https://registry.npmjs.org/xijie-m24/1.2.1   ----------》返回一个json对象
 https://purge.jsdelivr.net/gh/{user}/{repo}@{ref}/{path}
 https://purge.jsdelivr.net/gh/xijie-m24/npm_xijie-m24@main/images/joined-github.svg
 
+
+# npmmirror淘宝镜像源
+https://npmmirror.com/package/vue
+https://registry.npmmirror.com/vue/3.5.46/files/package.json     # 需要申请npmmirror的unpkg功能的白名单
+
 ```
